@@ -24,12 +24,12 @@ static GLuint ballTextureID = 0;
 // program must be started from the folder that contains Flags/ and
 // Textures/ (see README).
 static const char* FLAG_FILES[FLAG_COUNT] = {
-    "Flags/flag1.png",
-    "Flags/flag2.png"
+    "assets/Flags/flag1.png",
+    "assets/Flags/flag2.png"
 };
 
-static const char* GRASS_FILE = "Textures/grass.png";
-static const char* BALL_FILE = "Textures/ball.png";
+static const char* GRASS_FILE = "assets/Textures/grass.png";
+static const char* BALL_FILE  = "assets/Textures/ball.png";
 
 // Loads one image file and turns it into an OpenGL texture.
 // This is the loadTexture() function from the texture lab.

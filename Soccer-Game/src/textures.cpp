@@ -7,7 +7,7 @@
 #define STB_IMAGE_IMPLEMENTATION
 #include <iostream>
 #include <GL/glut.h>
-#include "stb_image.h"
+#include "../include/stb_image.h"
 
 const int FLAG_COUNT = 2;
 
